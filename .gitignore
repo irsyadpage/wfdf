@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions & shared libraries compiled by build steps
+*.so
+*.pyd
+*.dylib
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+build/
+dist/
+*.egg-info/
+
+# Pixi and environment files
+.pixi/
+.venv/
+env/
+venv/
+ENV/
+
+# Testing and caching
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# IDE files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

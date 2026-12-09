@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wfdf"
+version = "1.0.0"
+description = "A parallel binary data format for high-throughput Website Fingerprinting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Irsyad Aminuddin", email = "contact@irsyad.page"}
+]
+dependencies = [
+    "numpy>=1.20.0",
+    "zstandard>=0.22.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.urls]
+Homepage = "https://github.com/irsyadpage/wfdf"
+Repository = "https://github.com/irsyadpage/wfdf"
+Paper = "https://link.springer.com/article/10.1007/s44443-026-01137-z"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["wfdf"]
