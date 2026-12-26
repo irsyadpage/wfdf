@@ -1,0 +1,19 @@
+[workspace]
+authors = ["Irsyad Aminuddin <contact@irsyad.page>"]
+channels = ["conda-forge"]
+name = "wfdf"
+platforms = ["linux-64", "linux-aarch64", "osx-64", "osx-arm64", "win-64"]
+version = "1.0.0"
+
+[tasks]
+build-extension = "pip install -e ."
+test = "pytest tests/"
+
+[dependencies]
+python = ">=3.10,<3.15"
+numpy = ">=1.20.0,<3"
+zstandard = ">=0.22.0,<1"
+zstd = ">=1.5.0,<2"
+openssl = ">=3.0,<4"
+pip = ">=24.0,<26"
+pytest = ">=8.0,<9"
